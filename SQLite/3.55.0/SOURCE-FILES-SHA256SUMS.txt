@@ -1,0 +1,10 @@
+c3408626159420e3096ff78825648787eb92e3e1250ecbae1ea096cfeb1fd782  ./source/sqlite-amalgamation-3550000.zip
+30d4d8c1a7022c836d2c8fbbc38abf7021f552011e6af2d57c42dcbc93c07c29  ./source/sqlite-amalgamation-3550000.zip.contents.txt
+43e44e59dd4c60e3e6ec8189d8eab3d6cb90c76228d7296456bd237669cc742d  ./source/sqlite-amalgamation-3550000.zip.effective-url.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./source/sqlite-amalgamation-3550000.zip.license-paths.txt
+55835b7b02f300e196c91a2e99cabce178d5aa6b90a6977b78aee11a17547f22  ./source/sqlite-amalgamation-3550000.zip.upstream-sha3-256.txt
+253298b330bb5c78035db3334610b7aad3f03f92f6079a667ab22d58e3c91a8f  ./source/sqlite-src-3550000.zip
+32479e2a09b1347ac65c47244378f1ab3f0d8675e98b767646f840ee2c6921db  ./source/sqlite-src-3550000.zip.contents.txt
+ed46980c06ad9b784be2d63b0767dc119802c78c56e1ed602558a7f32b8f3ccf  ./source/sqlite-src-3550000.zip.effective-url.txt
+18109d63cf319320b7f5547a4a785b779060857e9067e53d5949c20397926cfc  ./source/sqlite-src-3550000.zip.license-paths.txt
+6b77ca197c44a7109c86e8ede72169865289ce43e3f28597fd7a5c261fd08394  ./source/sqlite-src-3550000.zip.upstream-sha3-256.txt
